@@ -8,7 +8,7 @@ A part from the first (#0) and last records which are system ones,
 the structure of a record is:
 
 -   0 (0x00) : Sighting year (1 signed word)
--   2 (0x02) : Locale code (1 byte) (see locales table below)
+-   2 (0x02) : [[Locale]] code (1 byte)
 -   3 (0x03) : ? (4 higher bits) 
 -   3 (0x03) : Sighting month (4 lower bits to encode up to 12)
 -   4 (0x04) : Sighting day (1 byte)
