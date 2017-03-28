@@ -27,7 +27,7 @@ the structure of a record is:
 -  13 (0x0D) : Elevation (1 signed word) in meters (-99 if N/A)
 -  15 (0x0F) : Relative altitude (1 signed word) in meters (999 if N/A)
 -  17 (0x11) : ?
--  18 (0x12) : Country code (1 byte) (see countries table below)
+-  18 (0x12) : [[Continent]] code (4 bits) + [[Country]] code (4 bits)
 -  19 (0x13) : Area code (3 chars)
 -  23 (0x17) : Location flags
 -  24 (0x18) : Miscellaneous flags
