@@ -1,4 +1,4 @@
-\*U\* UFO Database "locales" describe a kind of location, using the following codes:
+A \*U\* UFO Database [[input record|uDb input]] "locale" describes a kind of location, using the following codes:
 
 0. Metropolis
 1. Residential
