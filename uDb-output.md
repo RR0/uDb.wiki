@@ -1,4 +1,4 @@
-When required in CSV or XML format, uDb will output record fields in the following order:
+When required in CSV or XML format, uDb will output the following record fields per record:
 
 1. year
 1. month
