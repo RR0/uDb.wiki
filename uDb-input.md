@@ -40,4 +40,6 @@ the structure of a record is:
 -  31 (0x6d) : Description (78 chars) as `:`-separated rows.
 - 110 (0x6e) : Source code (1 byte) (see `usources.txt` file) 
 - 111 (0x6f) : Position in source (1 byte) but [not complete](https://github.com/RR0/uDb/issues/3)
+  - if page: No. of page
+  - if vol/issue: lower bits are issue No.
 - 112 (0x70) : Strangeness and credibility levels (1 byte), encoded as two hex chars (4 bits:4 bits)
