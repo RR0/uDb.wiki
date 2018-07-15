@@ -1,4 +1,4 @@
-A [`RecordOutput`] implements how an [[OutputRecord]] should be written using an output format.
+A [`RecordOutput`](https://github.com/RR0/uDb/blob/master/output/RecordOutput.ts) implements how an [[OutputRecord]] should be written using an output format.
 
 ## Examples
 
