@@ -2,6 +2,6 @@ Welcome to the uDb wiki!
 
 What would you like to learn about?
 
-* [[Software design]]
+* [[Design]]
 * [[uDb input]]
 * [[uDb output]]
