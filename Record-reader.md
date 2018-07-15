@@ -1,0 +1,1 @@
+A `RecordReader` allows to read raw types (bytes, strings, signed or unsigned integers...) from a *buffer*.
