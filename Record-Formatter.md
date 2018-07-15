@@ -1,0 +1,1 @@
+A RecordFormatter converts raw inputs (strings, bytes...) into typed properties.
