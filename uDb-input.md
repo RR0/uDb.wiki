@@ -22,7 +22,7 @@ Integers are little-endian.
 |---|---|---|---|
 | 0 (0x00) | 2 | Year | signed int (-999 to 2049) |
 | 2 (0x02) | 1 | [[Locale]] (terrain) | code 0-20 (the whole byte) |
-| 3 (0x03) | 4 bits (high) | Tag? | see [Month high nibble](#month-high-nibble) |
+| 3 (0x03) | 4 bits (high) | Unknown (probably the "tagged" status, unconfirmed) | see [Month high nibble](#user-content-month-high-nibble) |
 | 3 (0x03) | 4 bits (low) | Month | 1-12 |
 | 4 (0x04) | 3 bits (high) | Reference index, high bits | bits 8-10 of the 11-bits [[Reference index]] |
 | 4 (0x04) | 5 bits (low) | Day | 0-31 (0 = unknown) |
